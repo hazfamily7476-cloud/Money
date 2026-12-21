@@ -20,6 +20,12 @@ section{background:var(--card);border-radius:14px;padding:14px;margin-bottom:12p
 small{color:var(--mute);display:block}.bar{height:8px;background:var(--line);border-radius:8px;overflow:hidden;width:100%}.bar i{display:block;height:100%;background:var(--green)}
 .red{color:var(--red)}.btns{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
 dialog{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:14px;width:min(420px,94vw)}dialog label{display:block;margin:8px 0}dialog input,dialog select{width:100%}dialog img{max-width:100%}
+body{font-size:17px}button,select,input{min-height:46px;font-size:16px}input[type=month]{min-width:0}summary{padding:12px 0}
+h2{font-size:19px}section{padding:16px}.row>span:first-child{flex:1;min-width:45%}
+nav{position:fixed;left:0;right:0;bottom:0;z-index:5;display:grid;grid-template-columns:repeat(4,1fr);gap:2px;padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px));background:var(--card);border-top:1px solid var(--line)}
+nav button{border:0;padding:4px 0;font-size:12px;min-height:52px}nav button::before{display:block;font-size:20px;line-height:1.3}
+main{padding:12px 12px 150px}
+nav [data-x=Utama]::before{content:"🏠"}nav [data-x=Hutang]::before{content:"💳"}nav [data-x=Belanja]::before{content:"🧾"}nav [data-x=Simpanan]::before{content:"🐷"}nav [data-x=Bajet]::before{content:"📋"}nav [data-x=Laporan]::before{content:"📊"}nav [data-x=Arkib]::before{content:"🗂️"}nav [data-x=Tetapan]::before{content:"⚙️"}
 </style></head><body>
 <header><div id="head"></div></header><nav id="nav"></nav><main id="main"></main><dialog id="dlg"></dialog>
 <script>
